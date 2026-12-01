@@ -7,3 +7,4 @@ Icon=org.quackstation.QuackStation
 TryExec=quackstation-qt
 Exec=quackstation-qt %f
 Categories=Game;Emulator;Qt;
+StartupWMClass=quackstation-qt

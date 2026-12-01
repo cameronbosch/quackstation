@@ -5,7 +5,7 @@ I need serious help with these dependencies that were broken because of the unor
 This project started as an archived copy of DuckStation, a PSX emulator with a Qt front-end. It is now a separate project, aka, a hard fork of DuckStation.
 
 ## Why fork Duck Station?
-Prior to a license change that moved it from being a free and open source PSX emulator, DuckStation wss basically the only modern PSX emulator available for Linux and on Flathub. However, as of commit `25bc8a64803df7e702db66e0f11d7b7d0fdc99f2` on 1 September 2024, the main developer of DuckStation, stenzek, updated their license, changing it from the GPLv3 license to the PolyForm Strict License 1.0.0, which is a source available but proprietary (non-free) software license. It was later switched to the CC-BY-NC-ND license, which is also not a free and open source license, and is also not meant for licensing software under. This, plus stenzek making other erratic moves such as threatening to break Arch Linux users from maintaining an AUR package, made me worry about the future of PSX emulation on Linux. The final nail in the coffin was that in late October 2025, the FlatHub package was marked as deprecated and is no longer being updated. As it is not under a FOSS license anymore and stenzek has been behaving rather rudely and erractically to the FOSS and especially the Linux community, I thought somebody would step up to fork the final FOSS version of DuckStation. Unfortunately, until 30 October 2025, nobody stepped up to properly fork the final GPLv3 version of DuckStation, leaving FlatHub without _any_ PSX emulator at all.
+Prior to a license change that moved it from being a free and open source PSX emulator, DuckStation was basically the only modern PSX emulator available for Linux and on Flathub. However, as of commit `25bc8a64803df7e702db66e0f11d7b7d0fdc99f2` on 1 September 2024, the main developer of DuckStation, stenzek, updated their license, changing it from the GPLv3 license to the PolyForm Strict License 1.0.0, which is a source available but proprietary (non-free) software license. It was later switched to the CC-BY-NC-ND license, which is also not a free and open source license, and is also not meant for licensing software under. This, plus stenzek making other erratic moves such as threatening to break Arch Linux users from maintaining an AUR package, made me worry about the future of PSX emulation on Linux. The final nail in the coffin was that in late October 2025, the FlatHub package was marked as deprecated and is no longer being updated. As it is not under a FOSS license anymore and stenzek has been behaving rather rudely and erractically to the FOSS and especially the Linux community, I thought somebody would step up to fork the final FOSS version of QuackStation. Unfortunately, until 30 October 2025, nobody stepped up to properly fork the final GPLv3 version of DuckStation, leaving FlatHub without _any_ PSX emulator at all.
 
 For those who were wondering, the change that officially moved DuckStation from the GPLv3 to the first non FOSS license was shown here: <https://github.com/stenzek/duckstation/commit/9ca6b5430fb358b39f21ce0b2fc0268de954dd23>
 
@@ -41,7 +41,7 @@ QuackStation features a fully-featured frontend built using Qt, as well as a ful
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/cameronbosch/quackstation/md-images/main-qt.png" alt="Main Window Screenshot" />
-  <img src="https://raw.githubusercontent.com/cameronbosch/quackstation/md-images/bigduck.png" alt="Fullscreen UI Screenshot" />
+  <img src="https://raw.githubusercontent.com/cameronbosch/quackstation/md-images/bigquack.png" alt="Fullscreen UI Screenshot" />
 </p>
 
 Other features include:
@@ -106,11 +106,11 @@ Once downloaded and extracted, you can launch the emulator with `quackstation-qt
 
 ### Linux
 
-The only supported versions of DuckStation for Linux are the AppImage and Flatpak in the releases page. If you installed DuckStation from another source or distribution (e.g. EmuDeck), you should contact the packager for support, we have no control over it.
+The only supported versions of QuackStation for Linux are the AppImage and Flatpak in the releases page. If you installed QuackStation from another source or distribution (e.g. EmuDeck), you should contact the packager for support, we have no control over it.
 
 We plan to offer an official release on [Flathub](https://flathub.org/) again once the project gets back on track. This release will synchronized with the latest rolling/stable release on GitHub. This will become the primary and recommended way to use QuackStation once we get back on track.
 
-You **should not** install DuckStation from unofficial repositories such as the AUR, they are **known to be broken**.
+You **should not** install QuackStation from unofficial repositories such as the AUR, they are **known to be broken**.
 
 #### AppImage
 
@@ -158,7 +158,7 @@ If you have an external controller, you will need to map the buttons and sticks 
 
 A number of PAL region games use LibCrypt protection, requiring additional CD subchannel information to run properly. libcrypt not functioning usually manifests as hanging or crashing, but can sometimes affect gameplay too, depending on how the game implemented it.
 
-For these games, make sure that the CD image and its corresponding SBI (.sbi) file have the same name and are placed in the same directory. DuckStation will automatically load the SBI file when it is found next to the CD image.
+For these games, make sure that the CD image and its corresponding SBI (.sbi) file have the same name and are placed in the same directory. QuackStation will automatically load the SBI file when it is found next to the CD image.
 
 For example, if your disc image was named `Spyro3.cue`, you would place the SBI file in the same directory, and name it `Spyro3.sbi`.
 
@@ -219,11 +219,11 @@ An optional [SDL game controller database file](#sdl-game-controller-database) c
 
 This is located in the following places depending on the platform you're using:
 
-- Windows: My Documents\DuckStation
-- Linux: `$XDG_DATA_HOME/duckstation`, or `~/.local/share/duckstation`.
-- macOS: `~/Library/Application Support/DuckStation`.
+- Windows: My Documents\QuackStation
+- Linux: `$XDG_DATA_HOME/quackstation`, or `~/.local/share/quackstation`.
+- macOS: `~/Library/Application Support/QuackStation`.
 
-So, if you were using Linux, you would place your BIOS images in `~/.local/share/duckstation/bios`. This directory will be created upon running QuackStation
+So, if you were using Linux, you would place your BIOS images in `~/.local/share/quackstation/bios`. This directory will be created upon running QuackStation
 for the first time.
 
 If you wish to use a "portable" build, where the user directory is the same as where the executable is located, create an empty file named `portable.txt`

@@ -8,15 +8,15 @@ if(WIN32 OR APPLE)
 endif()
 
 if(BUILD_NOGUI_FRONTEND)
-  add_subdirectory(duckstation-nogui)
+  add_subdirectory(quackstation-nogui)
 endif()
 
 if(BUILD_QT_FRONTEND)
-  add_subdirectory(duckstation-qt)
+  add_subdirectory(quackstation-qt)
 endif()
 
 if(BUILD_REGTEST)
-  add_subdirectory(duckstation-regtest)
+  add_subdirectory(quackstation-regtest)
 endif()
 
 if(BUILD_TESTS)
